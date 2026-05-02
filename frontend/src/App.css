@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@400;500;600&display=swap');
+
+:root {
+  --bg-cream: #FDFBF7;       /* The exact warm white from the image */
+  --text-black: #1A1A1A;     
+  --brand-orange: #F37021;   
+  --glass-white: rgba(255, 255, 255, 0.95);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-cream);
+  font-family: 'Poppins', sans-serif;
+  color: var(--text-black);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Typography from the Design */
+h1, h2, h3, .serif-font {
+  font-family: 'Playfair Display', serif;
+}
+
+/* The "Soft Loft" Shadow */
+.shadow-soft {
+  box-shadow: 0 20px 60px -15px rgba(0, 0, 0, 0.05);
+}
+
+/* Orange Pill Buttons */
+.btn-primary {
+  background: linear-gradient(135deg, #F37021 0%, #FF8C42 100%);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(243, 112, 33, 0.3);
+}
+
+/* Toggle Switch Styling */
+.toggle-checkbox:checked {
+  right: 0;
+  border-color: #F37021;
+}
+.toggle-checkbox:checked + .toggle-label {
+  background-color: #F37021;
+}
